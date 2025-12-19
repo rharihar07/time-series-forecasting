@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Mac
+.DS_Store
+
+# Data (optional - if you don't want to push raw data)
+# data/
